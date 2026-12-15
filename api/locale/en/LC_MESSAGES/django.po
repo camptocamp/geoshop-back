@@ -221,6 +221,9 @@ msgstr ""
 msgid "description_long"
 msgstr ""
 
+msgid "terms_of_use"
+msgstr "Terms of use"
+
 msgid "genealogy"
 msgstr ""
 

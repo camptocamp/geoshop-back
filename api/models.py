@@ -209,6 +209,7 @@ class Metadata(models.Model):
         blank=True,
     )
     description_long = models.TextField(_("description_long"), blank=True)
+    terms_of_use = models.TextField(_("terms_of_use"), blank=True)
     genealogy = models.TextField(_("genealogy"), blank=True)
     datasource = models.CharField(
         _("datasource"), max_length=260, blank=True, null=True

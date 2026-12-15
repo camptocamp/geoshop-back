@@ -17,6 +17,20 @@
           </p>
         </td>
       </tr>
+      {% if terms_of_use %}
+      <tr>
+        <td>
+          {% trans "terms_of_use" %}
+        </td>
+        <td>
+          <p>
+            {% autoescape off %}
+            {{ terms_of_use }}
+            {% endautoescape %}
+          </p>
+        </td>
+      </tr>
+      {% endif %}
       {% if data_last_update_date %}
       <tr>
         <td>
