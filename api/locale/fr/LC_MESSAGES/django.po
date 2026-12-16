@@ -238,6 +238,9 @@ msgstr "catégorie eCH"
 msgid "description_long"
 msgstr "description longue"
 
+msgid "terms_of_use"
+msgstr "Conditions d'utilisation"
+
 msgid "genealogy"
 msgstr "généalogie"
 
